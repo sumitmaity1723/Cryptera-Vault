@@ -12,7 +12,7 @@ To revolutionize how individuals and organizations store digital assets by provi
 - **Transparency:** All transactions are recorded on-chain and verifiable by anyone.
 - **Ownership Transfer:** Ownership can be securely transferred to another address.
 
-## 🚀 Future Scope
+## 🚀 Future Scopes
 - Integrate **multi-signature** authorization for withdrawals.
 - Support **ERC-20 tokens** along with Ether deposits.
 - Add **time-locked withdrawals** for enhanced security.
